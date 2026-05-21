@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us – ThinkBlog</title>
+  <meta name="description" content="Learn about ThinkBlog – our mission to bring you high-quality news, insights, and articles on technology, lifestyle, health, and finance." />
+  <meta name="robots" content="index, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .about-hero {
+      padding: 130px 0 80px;
+      background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(108,99,255,0.2) 0%, transparent 70%);
+      text-align: center;
+    }
+    .about-hero h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      color: var(--white);
+      margin-bottom: 20px;
+    }
+    .about-hero p {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .about-section { padding: 64px 0; }
+    .about-section h2 {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      color: var(--white);
+      margin-bottom: 20px;
+    }
+    .about-section p {
+      color: var(--text-muted);
+      line-height: 1.8;
+      margin-bottom: 16px;
+      font-size: 1.02rem;
+    }
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+      margin-top: 40px;
+    }
+    .value-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      transition: var(--transition);
+    }
+    .value-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(108,99,255,0.3);
+      box-shadow: var(--shadow-glow);
+    }
+    .value-icon { font-size: 2.5rem; margin-bottom: 16px; }
+    .value-title {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--white);
+      margin-bottom: 10px;
+    }
+    .value-desc { color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      margin-top: 40px;
+    }
+    .team-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 20px;
+      text-align: center;
+      transition: var(--transition);
+    }
+    .team-card:hover { transform: translateY(-6px); }
+    .team-avatar {
+      width: 80px; height: 80px;
+      border-radius: 50%;
+      margin: 0 auto 16px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; font-weight: 700; color: white;
+    }
+    .team-name { font-weight: 700; color: var(--white); margin-bottom: 4px; }
+    .team-role { color: var(--text-light); font-size: 0.82rem; }
+    .mission-banner {
+      background: linear-gradient(135deg, rgba(108,99,255,0.15), rgba(139,92,246,0.1));
+      border: 1px solid rgba(108,99,255,0.2);
+      border-radius: var(--radius-lg);
+      padding: 48px;
+      text-align: center;
+      margin: 40px 0;
+    }
+    .mission-banner h2 { font-family: var(--font-heading); font-size: 1.8rem; color: var(--white); margin-bottom: 16px; }
+    .mission-banner p { color: var(--text-muted); font-size: 1.05rem; max-width: 600px; margin: 0 auto; }
+  </style>
+</head>
+<body>
+  <header class="header" id="header">
+    <nav class="nav container">
+      <div class="nav__logo">
+        <span class="logo__icon">✦</span>
+        <a href="index.html" class="logo__text">ThinkBlog</a>
+      </div>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="tech.html" class="nav__link">Technology</a></li>
+        <li><a href="lifestyle.html" class="nav__link">Lifestyle</a></li>
+        <li><a href="news.html" class="nav__link">News</a></li>
+        <li><a href="about.html" class="nav__link active">About</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="nav__hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="about-hero">
+      <div class="container">
+        <div class="hero__tag" style="display:inline-flex; margin-bottom:20px;">✦ Our Story</div>
+        <h1>We Believe Everyone Deserves<br/><span class="gradient-text">Quality Information</span></h1>
+        <p>ThinkBlog was built with one mission: to deliver insightful, accurate, and engaging content to curious minds everywhere — for free.</p>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <div class="container">
+        <div class="mission-banner">
+          <h2>📖 Our Mission</h2>
+          <p>In a world flooded with misinformation and clickbait, ThinkBlog is committed to publishing thoughtful, well-researched articles that genuinely help people make better decisions — about technology, health, money, and life.</p>
+        </div>
+
+        <div style="max-width: 760px;">
+          <h2>Who We Are</h2>
+          <p>ThinkBlog started as a passion project by a small group of writers, journalists, and tech enthusiasts who were frustrated by the low quality of content on the internet. We wanted to build something different — a blog that treats readers as intelligent adults.</p>
+          <p>Today, we publish fresh articles daily across categories including technology, lifestyle, health, finance, travel, and breaking news. Our content is read by over 50,000 people every month from India and around the world.</p>
+          <p>We are 100% independent. We earn through advertising (Google AdSense) which allows us to keep our content completely free for everyone.</p>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon">🎯</div>
+            <div class="value-title">Accuracy First</div>
+            <div class="value-desc">We fact-check every article before publishing. No clickbait, no misinformation — just honest, researched content.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">🆓</div>
+            <div class="value-title">Always Free</div>
+            <div class="value-desc">All our content is free to read. We sustain ourselves through advertising, never through paywalls.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">🌍</div>
+            <div class="value-title">For Everyone</div>
+            <div class="value-desc">We write for a global audience, with special focus on making complex topics accessible to Indian readers.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">🔄</div>
+            <div class="value-title">Always Fresh</div>
+            <div class="value-desc">New articles published daily. We stay on top of trends so you don't have to spend hours searching.</div>
+          </div>
+        </div>
+
+        <div style="margin-top: 80px;">
+          <h2>Meet the Team</h2>
+          <p style="color: var(--text-muted);">Behind every article is a real human who cares about the topic.</p>
+          <div class="team-grid">
+            <div class="team-card">
+              <div class="team-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">ED</div>
+              <div class="team-name">Editorial Team</div>
+              <div class="team-role">Writers & Journalists</div>
+            </div>
+            <div class="team-card">
+              <div class="team-avatar" style="background: linear-gradient(135deg, #11998e, #38ef7d);">TC</div>
+              <div class="team-name">Tech Contributors</div>
+              <div class="team-role">Technology Experts</div>
+            </div>
+            <div class="team-card">
+              <div class="team-avatar" style="background: linear-gradient(135deg, #f7971e, #ffd200);">FC</div>
+              <div class="team-name">Finance Writers</div>
+              <div class="team-role">Money & Investment</div>
+            </div>
+            <div class="team-card">
+              <div class="team-avatar" style="background: linear-gradient(135deg, #ff758c, #ff7eb3);">HC</div>
+              <div class="team-name">Health & Lifestyle</div>
+              <div class="team-role">Wellness Experts</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AD UNIT -->
+        <div class="ad-container" style="margin-top: 48px;">
+          <div class="ad-label">Advertisement</div>
+          <div class="ad-placeholder">
+            <div class="ad-placeholder__inner">
+              <span>📢</span>
+              <p>Google AdSense Ad Unit</p>
+              <small>Replace with your code after AdSense approval</small>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 60px; padding: 48px; background: var(--surface); border-radius: var(--radius-lg); border: 1px solid var(--border);">
+          <h2 style="font-family: var(--font-heading); color: var(--white); margin-bottom: 16px;">Want to Write for Us?</h2>
+          <p style="color: var(--text-muted); max-width: 500px; margin: 0 auto 24px;">We welcome guest contributors who have something valuable to share. If you're an expert in your field, we'd love to hear from you.</p>
+          <a href="contact.html" class="btn-primary" style="display:inline-flex;">Get In Touch →</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo"><span class="logo__icon">✦</span><span class="logo__text">ThinkBlog</span></div>
+        <p class="footer__tagline">Your daily dose of ideas, news, and inspiration.</p>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__heading">Legal</h4>
+        <ul class="footer__links">
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 ThinkBlog. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- ===== SEO META TAGS ===== -->
+  <title>ThinkBlog – Latest News, Tips & Insights</title>
+  <meta name="description" content="ThinkBlog brings you the latest news, trending topics, lifestyle tips, technology insights, and expert analysis. Stay informed and inspired every day." />
+  <meta name="keywords" content="blog, news, technology, lifestyle, tips, trending topics, insights, articles" />
+  <meta name="author" content="ThinkBlog" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://yourusername.github.io/thinkblog/" />
+
+  <!-- ===== OPEN GRAPH (Facebook/Meta Ads) ===== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ThinkBlog – Latest News, Tips & Insights" />
+  <meta property="og:description" content="Discover trending articles, in-depth guides, and fresh perspectives on technology, lifestyle, and more." />
+  <meta property="og:url" content="https://yourusername.github.io/thinkblog/" />
+  <meta property="og:image" content="https://yourusername.github.io/thinkblog/assets/og-image.jpg" />
+  <meta property="og:site_name" content="ThinkBlog" />
+
+  <!-- ===== TWITTER CARD ===== -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ThinkBlog – Latest News, Tips & Insights" />
+  <meta name="twitter:description" content="Discover trending articles, tips, and fresh perspectives every day." />
+  <meta name="twitter:image" content="https://yourusername.github.io/thinkblog/assets/og-image.jpg" />
+
+  <!-- ===== SCHEMA.ORG STRUCTURED DATA (SEO Boost) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "ThinkBlog",
+    "url": "https://yourusername.github.io/thinkblog/",
+    "description": "Latest news, tips, and insights on technology, lifestyle, and more.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "ThinkBlog",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://yourusername.github.io/thinkblog/assets/logo.png"
+      }
+    }
+  }
+  </script>
+
+  <!-- ===== GOOGLE FONTS ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+
+  <!-- ===== STYLESHEET ===== -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- ===================================================
+    GOOGLE ADSENSE — Replace ca-pub-XXXXXXXXXXXXXXXX with YOUR Publisher ID
+    Get it from: https://adsense.google.com
+  =================================================== -->
+  <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+  <!-- ===================================================
+    META PIXEL — Replace YOUR_PIXEL_ID with actual ID
+    Get it from: https://business.facebook.com → Events Manager
+  =================================================== -->
+  <!--
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'YOUR_PIXEL_ID');
+    fbq('track', 'PageView');
+  </script>
+  -->
+
+  <!-- Google tag (gtag.js) — Replace G-XXXXXXXXXX with your Analytics ID -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script> -->
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <div class="nav__logo">
+        <span class="logo__icon">✦</span>
+        <span class="logo__text">ThinkBlog</span>
+      </div>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html" class="nav__link active">Home</a></li>
+        <li><a href="tech.html" class="nav__link">Technology</a></li>
+        <li><a href="lifestyle.html" class="nav__link">Lifestyle</a></li>
+        <li><a href="news.html" class="nav__link">News</a></li>
+        <li><a href="about.html" class="nav__link">About</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="btn-subscribe" onclick="document.getElementById('newsletter').scrollIntoView({behavior:'smooth'})">Subscribe</button>
+        <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg"></div>
+      <div class="container hero__content">
+        <div class="hero__tag">🔥 Trending Today</div>
+        <h1 class="hero__title">Discover Stories That <span class="gradient-text">Matter to You</span></h1>
+        <p class="hero__subtitle">In-depth articles, breaking news, and expert insights on technology, lifestyle, health, and beyond — curated just for you.</p>
+        <div class="hero__cta">
+          <a href="#featured" class="btn-primary">Explore Articles</a>
+          <a href="#newsletter" class="btn-secondary">Get Daily Updates</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat"><span class="stat__num">50K+</span><span class="stat__label">Monthly Readers</span></div>
+          <div class="stat__divider"></div>
+          <div class="stat"><span class="stat__num">200+</span><span class="stat__label">Articles Published</span></div>
+          <div class="stat__divider"></div>
+          <div class="stat"><span class="stat__num">15+</span><span class="stat__label">Categories</span></div>
+        </div>
+      </div>
+      <div class="hero__scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===== AD BANNER TOP (AdSense) ===== -->
+    <div class="ad-container container" id="ad-top">
+      <div class="ad-label">Advertisement</div>
+      <!-- REPLACE THIS WITH YOUR ADSENSE AD UNIT CODE -->
+      <div class="ad-placeholder">
+        <div class="ad-placeholder__inner">
+          <span>📢</span>
+          <p>Google AdSense Ad will appear here</p>
+          <small>728×90 Leaderboard Ad Unit</small>
+        </div>
+      </div>
+      <!-- AdSense code example:
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+           data-ad-slot="XXXXXXXXXX"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <!-- ===== CATEGORY PILLS ===== -->
+    <section class="categories container" id="categories">
+      <div class="categories__scroll">
+        <button class="cat-pill active" data-filter="all" onclick="filterPosts('all', this)">All Posts</button>
+        <button class="cat-pill" data-filter="technology" onclick="filterPosts('technology', this)">💻 Technology</button>
+        <button class="cat-pill" data-filter="lifestyle" onclick="filterPosts('lifestyle', this)">🌿 Lifestyle</button>
+        <button class="cat-pill" data-filter="news" onclick="filterPosts('news', this)">📰 News</button>
+        <button class="cat-pill" data-filter="health" onclick="filterPosts('health', this)">💪 Health</button>
+        <button class="cat-pill" data-filter="finance" onclick="filterPosts('finance', this)">💰 Finance</button>
+        <button class="cat-pill" data-filter="travel" onclick="filterPosts('travel', this)">✈️ Travel</button>
+        <button class="cat-pill" data-filter="food" onclick="filterPosts('food', this)">🍕 Food</button>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED POSTS ===== -->
+    <section class="featured container" id="featured">
+      <div class="section-header">
+        <h2 class="section-title">Featured Articles</h2>
+        <a href="all-posts.html" class="see-all">View All →</a>
+      </div>
+
+      <div class="featured__grid" id="postsGrid">
+
+        <!-- FEATURED BIG CARD -->
+        <article class="card card--featured" data-category="technology">
+          <a href="post.html?id=1" class="card__image-wrap">
+            <div class="card__image card__image--gradient-blue">
+              <span class="card__emoji">🤖</span>
+            </div>
+            <span class="card__badge">Featured</span>
+          </a>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="card__cat cat--technology">Technology</span>
+              <span class="card__dot">·</span>
+              <time class="card__date" datetime="2026-05-20">May 20, 2026</time>
+              <span class="card__dot">·</span>
+              <span class="card__read">8 min read</span>
+            </div>
+            <h2 class="card__title"><a href="post.html?id=1">How AI is Completely Changing the Way We Work in 2026</a></h2>
+            <p class="card__excerpt">Artificial intelligence has moved beyond science fiction and is now reshaping every industry. Here's what you need to know to stay ahead...</p>
+            <div class="card__footer">
+              <div class="card__author">
+                <div class="author__avatar author__avatar--blue">TB</div>
+                <span class="author__name">ThinkBlog Team</span>
+              </div>
+              <div class="card__actions">
+                <button class="like-btn" onclick="toggleLike(this)" aria-label="Like">♥ <span>142</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 2 -->
+        <article class="card" data-category="lifestyle">
+          <a href="post.html?id=2" class="card__image-wrap">
+            <div class="card__image card__image--gradient-green">
+              <span class="card__emoji">🌿</span>
+            </div>
+          </a>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="card__cat cat--lifestyle">Lifestyle</span>
+              <span class="card__dot">·</span>
+              <time class="card__date" datetime="2026-05-19">May 19, 2026</time>
+              <span class="card__dot">·</span>
+              <span class="card__read">5 min read</span>
+            </div>
+            <h3 class="card__title"><a href="post.html?id=2">10 Morning Habits That Successful People Swear By</a></h3>
+            <p class="card__excerpt">Starting your day right can transform your productivity, mood, and overall well-being. These science-backed habits make the difference...</p>
+            <div class="card__footer">
+              <div class="card__author">
+                <div class="author__avatar author__avatar--green">SP</div>
+                <span class="author__name">Sara P.</span>
+              </div>
+              <button class="like-btn" onclick="toggleLike(this)" aria-label="Like">♥ <span>87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 3 -->
+        <article class="card" data-category="finance">
+          <a href="post.html?id=3" class="card__image-wrap">
+            <div class="card__image card__image--gradient-gold">
+              <span class="card__emoji">💰</span>
+            </div>
+          </a>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="card__cat cat--finance">Finance</span>
+              <span class="card__dot">·</span>
+              <time class="card__date" datetime="2026-05-18">May 18, 2026</time>
+              <span class="card__dot">·</span>
+              <span class="card__read">6 min read</span>
+            </div>
+            <h3 class="card__title"><a href="post.html?id=3">How to Start Investing with Just ₹500 Per Month</a></h3>
+            <p class="card__excerpt">You don't need a large amount to build wealth. Smart micro-investing strategies can grow your money over time with minimal risk...</p>
+            <div class="card__footer">
+              <div class="card__author">
+                <div class="author__avatar author__avatar--gold">RK</div>
+                <span class="author__name">Raj K.</span>
+              </div>
+              <button class="like-btn" onclick="toggleLike(this)" aria-label="Like">♥ <span>203</span></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- IN-FEED AD CARD -->
+        <div class="card card--ad" id="ad-infeed">
+          <div class="ad-label">Advertisement</div>
+          <div class="ad-placeholder ad-placeholder--card">
+            <div class="ad-placeholder__inner">
+              <span>📢</span>
+              <p>In-Feed Ad Unit</p>
+              <small>300×250 Medium Rectangle</small>
+            </div>
+          </div>
+          <!-- AdSense In-Feed Ad:
+          <ins class="adsbygoogle"
+               style="display:block"
+               data-ad-format="fluid"
+               data-ad-layout-key="-fb+5w+4e-db+86"
+               data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+               data-ad-slot="XXXXXXXXXX"></ins>
+          <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+          -->
+        </div>
+
+        <!-- CARD 4 -->
+        <article class="card" data-category="health">
+          <a href="post.html?id=4" class="card__image-wrap">
+            <div class="card__image card__image--gradient-pink">
+              <span class="card__emoji">💪</span>
+            </div>
+          </a>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="card__cat cat--health">Health</span>
+              <span class="card__dot">·</span>
+              <time class="card__date" datetime="2026-05-17">May 17, 2026</time>
+              <span class="card__dot">·</span>
+              <span class="card__read">4 min read</span>
+            </div>
+            <h3 class="card__title"><a href="post.html?id=4">The Simple 30-Minute Workout Routine Anyone Can Do at Home</a></h3>
+            <p class="card__excerpt">No gym, no equipment, no excuses. This efficient home workout targets your entire body and takes less time than your lunch break...</p>
+            <div class="card__footer">
+              <div class="card__author">
+                <div class="author__avatar author__avatar--pink">AM</div>
+                <span class="author__name">Anika M.</span>
+              </div>
+              <button class="like-btn" onclick="toggleLike(this)" aria-label="Like">♥ <span>165</span></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 5 -->
+        <article class="card" data-category="news">
+          <a href="post.html?id=5" class="card__image-wrap">
+            <div class="card__image card__image--gradient-purple">
+              <span class="card__emoji">🌍</span>
+            </div>
+          </a>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="card__cat cat--news">News</span>
+              <span class="card__dot">·</span>
+              <time class="card__date" datetime="2026-05-20">May 20, 2026</time>
+              <span class="card__dot">·</span>
+              <span class="card__read">3 min read</span>
+            </div>
+            <h3 class="card__title"><a href="post.html?id=5">Top 5 Global Stories You Need to Know This Week</a></h3>
+            <p class="card__excerpt">From geopolitics to climate breakthroughs, here's your concise briefing of the most impactful news stories of the week...</p>
+            <div class="card__footer">
+              <div class="card__author">
+                <div class="author__avatar author__avatar--purple">NS</div>
+                <span class="author__name">News Desk</span>
+              </div>
+              <button class="like-btn" onclick="toggleLike(this)" aria-label="Like">♥ <span>91</span></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 6 -->
+        <article class="card" data-category="travel">
+          <a href="post.html?id=6" class="card__image-wrap">
+            <div class="card__image card__image--gradient-orange">
+              <span class="card__emoji">✈️</span>
+            </div>
+          </a>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="card__cat cat--travel">Travel</span>
+              <span class="card__dot">·</span>
+              <time class="card__date" datetime="2026-05-16">May 16, 2026</time>
+              <span class="card__dot">·</span>
+              <span class="card__read">7 min read</span>
+            </div>
+            <h3 class="card__title"><a href="post.html?id=6">Best Budget Travel Destinations in Asia for 2026</a></h3>
+            <p class="card__excerpt">Explore breathtaking landscapes and rich cultures without breaking the bank. These hidden gems offer unforgettable experiences...</p>
+            <div class="card__footer">
+              <div class="card__author">
+                <div class="author__avatar author__avatar--orange">VT</div>
+                <span class="author__name">Vikram T.</span>
+              </div>
+              <button class="like-btn" onclick="toggleLike(this)" aria-label="Like">♥ <span>134</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- end postsGrid -->
+
+      <div class="load-more-wrap">
+        <button class="btn-load-more" id="loadMoreBtn" onclick="loadMore()">Load More Articles</button>
+      </div>
+    </section>
+
+    <!-- ===== SIDEBAR LAYOUT (for wider screens) ===== -->
+    <section class="content-with-sidebar container">
+      <div class="main-content">
+
+        <!-- TRENDING POSTS -->
+        <div class="trending-section">
+          <div class="section-header">
+            <h2 class="section-title">🔥 Trending Now</h2>
+          </div>
+          <div class="trending-list">
+            <a href="post.html?id=7" class="trending-item">
+              <span class="trending-num">01</span>
+              <div class="trending-info">
+                <span class="trending-cat cat--technology">Technology</span>
+                <h4>ChatGPT vs Gemini vs Claude: Which AI is Best for Students in 2026?</h4>
+                <span class="trending-date">May 20 · 10 min read</span>
+              </div>
+            </a>
+            <a href="post.html?id=8" class="trending-item">
+              <span class="trending-num">02</span>
+              <div class="trending-info">
+                <span class="trending-cat cat--finance">Finance</span>
+                <h4>7 Ways to Make Money Online Without Any Investment in 2026</h4>
+                <span class="trending-date">May 19 · 8 min read</span>
+              </div>
+            </a>
+            <a href="post.html?id=9" class="trending-item">
+              <span class="trending-num">03</span>
+              <div class="trending-info">
+                <span class="trending-cat cat--health">Health</span>
+                <h4>Why You Should Drink Green Tea Every Morning: Science Says So</h4>
+                <span class="trending-date">May 18 · 5 min read</span>
+              </div>
+            </a>
+            <a href="post.html?id=10" class="trending-item">
+              <span class="trending-num">04</span>
+              <div class="trending-info">
+                <span class="trending-cat cat--lifestyle">Lifestyle</span>
+                <h4>Digital Detox: How to Reclaim Your Time from Social Media</h4>
+                <span class="trending-date">May 17 · 6 min read</span>
+              </div>
+            </a>
+            <a href="post.html?id=11" class="trending-item">
+              <span class="trending-num">05</span>
+              <div class="trending-info">
+                <span class="trending-cat cat--news">News</span>
+                <h4>India's Tech Sector Grows 40% as Global Demand Surges</h4>
+                <span class="trending-date">May 16 · 4 min read</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- MID-PAGE AD -->
+        <div class="ad-container" id="ad-mid">
+          <div class="ad-label">Advertisement</div>
+          <div class="ad-placeholder">
+            <div class="ad-placeholder__inner">
+              <span>📢</span>
+              <p>Responsive Ad Unit – Mid Page</p>
+              <small>Auto-sized by AdSense</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+
+        <!-- SIDEBAR AD (Sticky) -->
+        <div class="ad-container sidebar-ad" id="ad-sidebar">
+          <div class="ad-label">Advertisement</div>
+          <div class="ad-placeholder ad-placeholder--sidebar">
+            <div class="ad-placeholder__inner">
+              <span>📢</span>
+              <p>Sidebar Ad</p>
+              <small>300×600 Half Page</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- POPULAR TAGS -->
+        <div class="sidebar-widget">
+          <h3 class="widget-title">Popular Tags</h3>
+          <div class="tag-cloud">
+            <a href="#" class="tag">AI</a>
+            <a href="#" class="tag">ChatGPT</a>
+            <a href="#" class="tag">Health</a>
+            <a href="#" class="tag">Money</a>
+            <a href="#" class="tag">Travel</a>
+            <a href="#" class="tag">Productivity</a>
+            <a href="#" class="tag">Fitness</a>
+            <a href="#" class="tag">Food</a>
+            <a href="#" class="tag">News India</a>
+            <a href="#" class="tag">Startup</a>
+            <a href="#" class="tag">Investment</a>
+            <a href="#" class="tag">YouTube</a>
+          </div>
+        </div>
+
+        <!-- FOLLOW US -->
+        <div class="sidebar-widget">
+          <h3 class="widget-title">Follow Us</h3>
+          <div class="social-links">
+            <a href="#" class="social-btn social-btn--fb" id="follow-facebook" aria-label="Facebook">
+              <span class="social-icon">f</span>
+              <span>Facebook</span>
+            </a>
+            <a href="#" class="social-btn social-btn--ig" id="follow-instagram" aria-label="Instagram">
+              <span class="social-icon">📷</span>
+              <span>Instagram</span>
+            </a>
+            <a href="#" class="social-btn social-btn--tw" id="follow-twitter" aria-label="Twitter">
+              <span class="social-icon">𝕏</span>
+              <span>Twitter / X</span>
+            </a>
+            <a href="#" class="social-btn social-btn--yt" id="follow-youtube" aria-label="YouTube">
+              <span class="social-icon">▶</span>
+              <span>YouTube</span>
+            </a>
+          </div>
+        </div>
+
+      </aside>
+    </section>
+
+    <!-- ===== NEWSLETTER SECTION ===== -->
+    <section class="newsletter" id="newsletter">
+      <div class="newsletter__bg"></div>
+      <div class="container newsletter__content">
+        <div class="newsletter__icon">✉️</div>
+        <h2 class="newsletter__title">Never Miss a Story</h2>
+        <p class="newsletter__subtitle">Join 50,000+ readers who get fresh articles, exclusive tips, and breaking news delivered to their inbox every morning.</p>
+        <form class="newsletter__form" onsubmit="subscribeNewsletter(event)" id="newsletterForm">
+          <div class="newsletter__input-wrap">
+            <input type="email" id="newsletterEmail" placeholder="Enter your email address..." required class="newsletter__input" />
+            <button type="submit" class="newsletter__btn" id="subscribeBtn">Subscribe Free</button>
+          </div>
+          <p class="newsletter__note">🔒 No spam, ever. Unsubscribe anytime.</p>
+        </form>
+        <div class="newsletter__success" id="newsletterSuccess" style="display:none;">
+          <span>🎉</span> You're subscribed! Check your inbox for a confirmation.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BOTTOM AD ===== -->
+    <div class="ad-container container" id="ad-bottom">
+      <div class="ad-label">Advertisement</div>
+      <div class="ad-placeholder">
+        <div class="ad-placeholder__inner">
+          <span>📢</span>
+          <p>Bottom Banner Ad – 728×90</p>
+          <small>Replace with AdSense code after approval</small>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <span class="logo__icon">✦</span>
+          <span class="logo__text">ThinkBlog</span>
+        </div>
+        <p class="footer__tagline">Your daily dose of ideas, news, and inspiration. Written by real people who care.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook" class="footer__social-link">f</a>
+          <a href="#" aria-label="Instagram" class="footer__social-link">📷</a>
+          <a href="#" aria-label="Twitter" class="footer__social-link">𝕏</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__heading">Categories</h4>
+        <ul class="footer__links">
+          <li><a href="tech.html">Technology</a></li>
+          <li><a href="lifestyle.html">Lifestyle</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="#">Health</a></li>
+          <li><a href="#">Finance</a></li>
+          <li><a href="#">Travel</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__heading">Company</h4>
+        <ul class="footer__links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="write-for-us.html">Write For Us</a></li>
+          <li><a href="advertise.html">Advertise</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__heading">Legal</h4>
+        <ul class="footer__links">
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+          <li><a href="sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 ThinkBlog. All rights reserved. Made with ❤️</p>
+      <p class="footer__adsense-note">This site participates in advertising programs to support free content.</p>
+    </div>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+  <!-- ===== COOKIE CONSENT ===== -->
+  <div class="cookie-banner" id="cookieBanner">
+    <div class="cookie-banner__content">
+      <span>🍪</span>
+      <p>We use cookies to improve your experience and serve personalized ads. By continuing, you agree to our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+    </div>
+    <div class="cookie-banner__actions">
+      <button class="cookie-btn cookie-btn--accept" onclick="acceptCookies()" id="acceptCookiesBtn">Accept All</button>
+      <button class="cookie-btn cookie-btn--decline" onclick="declineCookies()" id="declineCookiesBtn">Decline</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

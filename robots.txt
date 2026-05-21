@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Sitemap location - UPDATE with your actual URL
+Sitemap: https://yourusername.github.io/thinkblog/sitemap.xml
+
+# Disallow admin/private pages if any
+Disallow: /admin/
+Disallow: /private/
